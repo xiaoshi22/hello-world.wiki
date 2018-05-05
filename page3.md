@@ -1,0 +1,1 @@
+New generated page
