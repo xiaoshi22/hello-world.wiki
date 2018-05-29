@@ -1,8 +1,2 @@
-***
-Hellp
-***
-sdfs
-\sum
-***
-$B$$$f(x) = \lambda e^{-\lambda x}$$
+$e^{i \pi} + 1 = 0$
 
